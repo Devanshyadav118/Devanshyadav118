@@ -1,7 +1,7 @@
 ### Hey, I'm Devansh
 
 here to share ideas i wish existed irl. mostly for fun,
-sometimes just because the existing thing annoyed me enough 😭
+sometimes just because the existing thing annoyed me enough.
 
 **Currently cooking**
 - [Curio](https://github.com/Devanshyadav118/curio) — an Android app for
