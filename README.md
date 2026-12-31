@@ -7,6 +7,8 @@ occasionally because the existing thing annoyed me enough.
 - [Curio](https://github.com/Devanshyadav118/curio) — an Android app for
   intentional video discovery. Feed your curiosity, not the algorithm.
   First public alpha is out; feedback welcome.
+- [footprint](https://github.com/Devanshyadav118/footprint) — a modular
+  OSINT tool for discovering public digital interactions.
 
 **Tools I reach for**
 Kotlin · Android · Python · Linux · GitHub Actions
