@@ -1,20 +1,37 @@
-### Devansh. Also answers to Heisenberg.
+<p align="center">
+  <img src="assets/heisenberg-banner.svg" alt="Devansh. Also answers to Heisenberg." width="100%">
+</p>
 
-here to share ideas i wish existed irl. mostly for fun,
-sometimes just because the existing thing annoyed me enough.
+<p align="center">
+  <strong>here to share ideas i wish existed irl</strong><br>
+  mostly for fun, sometimes just because the existing thing annoyed me enough.
+</p>
 
-**Currently cooking**
-- [Curio](https://github.com/Devanshyadav118/curio) — an Android app for
-  intentional video discovery. Feed your curiosity, not the algorithm.
-  First public alpha is out. Handle with care; feedback welcome.
-- [footprint](https://github.com/Devanshyadav118/footprint) — a modular
-  OSINT tool for discovering public digital interactions. For educational purposes, obviously.
+---
 
-**Equipment**
+### Currently cooking
+
+| Batch | Formula | Status |
+| --- | --- | --- |
+| **[Curio](https://github.com/Devanshyadav118/curio)** | An Android app for intentional video discovery. Feed your curiosity, not the algorithm. | First public alpha is out. Handle with care; feedback welcome. |
+| **[footprint](https://github.com/Devanshyadav118/footprint)** | A modular OSINT tool for discovering public digital interactions. | For educational purposes, obviously. |
+
+### Equipment
+
+```text
 Kotlin · Android · Python · Linux · GitHub Actions
+```
 
-**Distribution**
-- Curio releases: https://github.com/Devanshyadav118/curio/releases
-- Say hi in [Curio Discussions](https://github.com/Devanshyadav118/curio/discussions)
+No unnecessary ingredients.
 
-> I am the one who ships.
+### Distribution
+
+- **Curio releases:** [the latest batch](https://github.com/Devanshyadav118/curio/releases)
+- **Feedback:** [Curio Discussions](https://github.com/Devanshyadav118/curio/discussions)
+- **Quality control:** if it shipped, it was tested. If it broke, it gets fixed.
+
+---
+
+<p align="center">
+  <em>I am the one who ships.</em>
+</p>
