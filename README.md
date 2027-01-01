@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>here to share ideas i wish existed irl</strong><br>
+  <strong>here to cook ideas i wish existed irl</strong><br>
   mostly for fun, sometimes just because the existing thing annoyed me enough.
 </p>
 
